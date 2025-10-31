@@ -1,12 +1,24 @@
 pipeline {
-agent any {
-stages {
-stage('Build')
-{
-steps{
-echo 'code pulled from github and pipeline executed'
+    agent any
+
+    stages {
+        stage('Build') {
+            steps {
+                echo "Building Project..."
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "Testing Project..."
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo "Deploying Project..."
+            }
+        }
+    }
 }
-}
-}
-}
-}
+
